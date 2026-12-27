@@ -27,14 +27,10 @@ When you run several client projects at once, the work gets lost between the cal
 
 - One HTML file with plain JavaScript. No server, no sign-up and nothing to install.
 - Your data is saved in your own browser and isn't sent anywhere.
-- **This version** finds tasks by matching common phrases. The sample result was made in advance and is labelled that way.
-- **A second version runs inside Claude.** There, Claude reads the notes and can polish the emails. The code checks its work: quotes must appear in the notes, and changed numbers or dates in an email trigger a warning.
 
 ## Limits
 
-- Phrase matching misses things that are worded in unusual ways.
-- The quote check proves a sentence exists in the notes. It doesn't prove the item was understood correctly, which is why a person approves each one.
-- Data doesn't sync between devices.
+
 
 All companies, people and numbers are made up.
 
