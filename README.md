@@ -34,4 +34,4 @@ When you run several client projects at once, the work gets lost between the cal
 
 All companies, people and numbers are made up.
 
-Built by Vishnu Sunil with Claude.
+Built by Vishnu Sunil.
