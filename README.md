@@ -28,10 +28,6 @@ When you run several client projects at once, the work gets lost between the cal
 - One HTML file with plain JavaScript. No server, no sign-up and nothing to install.
 - Your data is saved in your own browser and isn't sent anywhere.
 
-## Limits
-
-
-
 All companies, people and numbers are made up.
 
 Built by Vishnu Sunil.
